@@ -11,7 +11,7 @@ import time
 DEFAULT_MODEL = "models/best_v1.pt"
 DEFAULT_CONF = 0.32
 DEFAULT_IOU = 0.60
-DEFAULT_IMGSZ = 640
+DEFAULT_IMGSZ = 960
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 CSV_FIELDS = ["timestamp", "mode", "source", "frame_index", "class_name", "confidence", "x1", "y1", "x2", "y2"]
 

@@ -27,7 +27,7 @@ class GuiConfig:
     source: str = ""
     confidence: float = 0.32
     iou: float = 0.60
-    imgsz: int = 640
+    imgsz: int = 960
     camera_id: int = 0
     record_camera: bool = False
     output_root: str = "outputs"

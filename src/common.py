@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import time
 
-DEFAULT_MODEL = "models/best_v1.pt"
+DEFAULT_MODEL = "models/best_v2.pt"
 DEFAULT_CONF = 0.32
 DEFAULT_IOU = 0.60
 DEFAULT_IMGSZ = 960

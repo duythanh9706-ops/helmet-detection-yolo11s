@@ -48,7 +48,7 @@ def load_yolo(model_path: str):
     if not path.is_file():
         raise FileNotFoundError(
             f"Chưa có trọng số mô hình: {path}\n"
-            "Hãy chép file best_v1.pt đã huấn luyện vào models/ "
+            "Hãy chép file best_v2.pt đã huấn luyện vào models/ "
             "hoặc cung cấp đường dẫn bằng --model."
         )
     from ultralytics import YOLO
